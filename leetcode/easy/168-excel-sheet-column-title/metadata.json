@@ -1,0 +1,23 @@
+{
+  "title": "Excel Sheet Column Title",
+  "titleSlug": "excel-sheet-column-title",
+  "frontendQuestionId": "168",
+  "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-title/",
+  "difficulty": "Easy",
+  "topics": [
+    "Math",
+    "String"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-01T15:06:55.922Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-01T15:06:58.252Z"
+}
